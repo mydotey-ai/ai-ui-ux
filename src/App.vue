@@ -2,13 +2,7 @@
 </script>
 
 <template>
-  <div id="app">
-    <h1>餐饮点餐系统</h1>
+  <div id="app" class="min-h-screen bg-background">
+    <h1 class="text-2xl font-bold text-primary p-4">餐饮点餐系统</h1>
   </div>
 </template>
-
-<style>
-#app {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-}
-</style>
