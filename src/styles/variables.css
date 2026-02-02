@@ -1,0 +1,38 @@
+:root {
+  /* 主色调 */
+  --color-primary: #1989fa;
+  --color-success: #07c160;
+  --color-warning: #ff976a;
+  --color-danger: #ee0a24;
+
+  /* 中性色 */
+  --color-text-primary: #323233;
+  --color-text-secondary: #969799;
+  --color-border: #ebedf0;
+  --color-background: #f7f8fa;
+
+  /* 功能色 */
+  --color-price: #ee0a24;
+  --color-tag: #ff976a;
+
+  /* 字号 */
+  --font-size-large: 20px;
+  --font-size-medium: 16px;
+  --font-size-base: 14px;
+  --font-size-small: 12px;
+
+  /* 字重 */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+
+  /* 间距 */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}

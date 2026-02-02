@@ -2,6 +2,9 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import App from './App.vue'
 import 'vant/lib/index.css'
+import './styles/reset.css'
+import './styles/variables.css'
+import './styles/common.css'
 import './styles/tailwind.css'
 
 const app = createApp(App)
