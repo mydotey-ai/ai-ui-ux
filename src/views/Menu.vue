@@ -24,7 +24,7 @@ onMounted(async () => {
       getDishesList({ storeId })
     ])
     categories.value = categoriesRes
-    dishes.value = dishesRes
+    dishes.value = dishesRes.list || []
     if (categories.value.length > 0) {
       activeCategoryId.value = categories.value[0].id
     }

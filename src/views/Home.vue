@@ -17,7 +17,7 @@ onMounted(async () => {
   loading.value = true
   try {
     const res = await getStoreList()
-    stores.value = res
+    stores.value = res.list || []
   } finally {
     loading.value = false
   }
